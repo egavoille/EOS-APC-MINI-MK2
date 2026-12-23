@@ -1,0 +1,19 @@
+{
+  "name": "apc-mini-mk2-eos-bridge",
+  "version": "1.1.0",
+  "description": "Akai APC mini mk2 → ETC Eos : pads, faders et LED remappables dans le navigateur, relais OSC sans dépendance.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/test_relay.js"
+  },
+  "engines": {
+    "node": ">=16"
+  },
+  "keywords": ["etc-eos", "osc", "midi", "akai", "apc-mini", "apc-mini-mk2", "lighting", "web-midi"],
+  "homepage": "https://github.com/egavoille/EOS-APC-MINI-MK2#readme",
+  "repository": { "type": "git", "url": "git+https://github.com/egavoille/EOS-APC-MINI-MK2.git" },
+  "bugs": { "url": "https://github.com/egavoille/EOS-APC-MINI-MK2/issues" },
+  "license": "MIT",
+  "private": true
+}
